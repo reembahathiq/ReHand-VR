@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ff9042236a37d2439ad8b5d52c3e77c, type: 3}
+  m_Name: TherapistSettings
+  m_EditorClassIdentifier: Assembly-CSharp::ReHand.Core.TherapistSettings
+  levelPercents:
+  - 50
+  - 60
+  - 70
+  - 80
+  - 90
+  - 100
+  defaultStartLevel: 3
+  defaultMinLevel: 1
+  tasks:
+  - taskId: K1
+    startLevel: 6
+    minLevel: 1
+    enabled: 1
+  - taskId: K2
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: K3
+    startLevel: 4
+    minLevel: 1
+    enabled: 1
+  - taskId: K4
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: G1
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: G2
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: G3
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: B1
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: B2
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  - taskId: B3
+    startLevel: 3
+    minLevel: 1
+    enabled: 1
+  sessionLimitMinutes: 15
+  restReminderMinutes: 5
