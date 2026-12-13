@@ -41,7 +41,7 @@ The **player** is a seated stroke survivor using the affected arm. The **therapi
 | Member | Main responsibilities |
 | --- | --- |
 | Reem Ahmed Bahathiq | Proposal, plan, report, presentation; XR set-up and Quest build; shared rules and calibration; session rules and therapist features; Noor AI integration and tests; GitHub |
-| Manal [surname] | Kitchen design; garden scene and tasks G1–G3; testing |
+| Manal Alamir | Kitchen design; garden scene and tasks G1–G3; testing |
 | Seham Alansari | Bedroom scene and tasks B1–B3; Noor; results screen; demo video |
 
 Individual contribution statements are in the technical report (Appendix D).
